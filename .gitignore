@@ -1,0 +1,17 @@
+# Airflow
+infrastructure/logs/
+airflow.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Docker
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
